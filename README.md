@@ -149,7 +149,3 @@ src/
 - Admin panel
 - OTP authentication with mobile number
 - Google OAuth integration (partially implemented)
-# backup
-# backup
-# tanstack
-# tanstack
